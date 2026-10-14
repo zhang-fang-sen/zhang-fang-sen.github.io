@@ -1,12 +1,17 @@
 [
   ".nojekyll",
-  "assets/index-CMS2vwIc.js",
-  "assets/index-DH5oKT0f.css",
+  "assets/index-5cRUpqAu.js",
+  "assets/index-K7M5z3kQ.css",
   "favicon.svg",
   "game-crosshair.svg",
   "index.html",
   "media/neon-rogue-2d/1.1/WebGL.data",
   "media/neon-rogue-2d/1.1/WebGL.framework.js",
   "media/neon-rogue-2d/1.1/WebGL.loader.js",
-  "media/neon-rogue-2d/1.1/WebGL.wasm"
+  "media/neon-rogue-2d/1.1/WebGL.wasm",
+  "showcase/neon-rogue-2d/2026-10/asset-library.png",
+  "showcase/neon-rogue-2d/2026-10/game-config.png",
+  "showcase/neon-rogue-2d/2026-10/gameplay-poster.jpg",
+  "showcase/neon-rogue-2d/2026-10/gameplay.mp4",
+  "showcase/neon-rogue-2d/2026-10/level-editor.png"
 ]
