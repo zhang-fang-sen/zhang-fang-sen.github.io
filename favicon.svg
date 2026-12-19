@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <path fill="#42f5ff" d="M2 54 13 10h13l14 24 6-24h16L51 54H38L24 30l-6 24Z"/>
-  <path fill="#ff368f" d="M31 10h10l-3 12Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- 一颗带十字键的轨道行星，既是页面标记也是小尺寸标签栏图标。 -->
+  <g transform="rotate(-28 32 32)">
+    <circle cx="32" cy="32" r="21" fill="#65ffe0"/>
+    <path d="M11 25C-13 36 17 42 42 37C66 33 67 27 52 25" stroke="#05101b" stroke-width="8"/>
+    <path d="M11 25C-13 36 17 42 42 37C66 33 67 27 52 25" stroke="#65ffe0" stroke-width="4" stroke-linecap="round"/>
+    <path d="M22 24h12m-6-6v12" stroke="#05101b" stroke-width="4"/>
+    <circle cx="40" cy="28" r="2.3" fill="#05101b"/>
+    <circle cx="45" cy="23" r="2.3" fill="#05101b"/>
+  </g>
+  <path d="M50 1Q50 9 59 10Q50 11 50 20Q49 11 41 10Q49 9 50 1" fill="#ff9f85"/>
 </svg>
